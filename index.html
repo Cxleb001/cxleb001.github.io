@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caleb Samante</title>
+<meta name="claude:search" content="Personal portfolio and resume website for a mechanical engineering student and Python developer. Visitors browse software projects in AI agents, trading research and payments, engineering coursework, and skills, then message him on WhatsApp or by email from a built-in contact form. Styled like an engineering drawing sheet with a title block and a dimensioned shaft section.">
+<meta name="description" content="Caleb Samante: mechanical engineering student and Python developer in Kenya. AI agents, trading research tools, payments software and machine design.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a drawing office's quiet precision; exact, plain, confident.
+   IDEA: the portfolio behaves like an engineering drawing sheet: frame, title block, dimensions, parts list.
+   PICTURE: longitudinal section A-A of Caleb's own hollow shaft, with cobalt dimension lines drawing in.
+   COLOUR and TYPE: white sheet, graphite ink, cobalt dimensioning, pale cobalt zones; Barlow Condensed for drawing lettering, IBM Plex Sans for reading.
+   LAYOUT: framed hero sheet with title block, ruled project rows like a parts list, spec tables, full-width cobalt contact band. */
+:root{color-scheme:light dark;--paper:light-dark(#ffffff,#0a0d18);--ink:light-dark(#1b1d22,#e8ebf5);--muted:light-dark(#585e6c,#9ba4ba);--cobalt:light-dark(#1240e0,#7d97ff);--zone:light-dark(#eef2ff,#111a35);--line:light-dark(#cfd5e3,#263052);--band:light-dark(#1240e0,#1534b8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.4vw,50px)}h3{font-size:30px}
+a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border:2px solid var(--cobalt);background:var(--cobalt);color:#fff;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;cursor:pointer;border-radius:3px}
+.btn.ghost{background:transparent;color:var(--cobalt)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+
+<style>
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--paper)}
+.brand{font:700 22px "Barlow Condensed",sans-serif;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.nav nav{display:flex;gap:4px;overflow-x:auto}
+.nav nav a{flex:none;text-decoration:none;padding:10px 12px;min-height:44px;color:var(--muted);font-weight:500}
+.nav nav a:hover{color:var(--cobalt)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+@media(max-width:600px){.nav nav{gap:0;margin-inline:-7px}.nav nav a{padding:10px 7px;font-size:15px}}
+</style>
+<header class="nav">
+  <a class="brand" href="#top">Caleb Samante</a>
+  <nav aria-label="Sections"><a href="#work">Software</a><a href="#course">Coursework</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+
+<style>
+.zones{display:flex;justify-content:space-around;max-width:1240px;margin:0 auto 10px;color:var(--muted);font:500 14px "Barlow Condensed",sans-serif}
+.frame{max-width:1240px;margin:0 auto;border:2px solid var(--ink);outline:1px solid var(--ink);outline-offset:7px;padding:clamp(20px,3.6vw,48px)}
+.hero h1{font-size:clamp(54px,10.5vw,132px);font-weight:700;letter-spacing:-.01em;line-height:.95}
+.who p{margin:0 0 14px;max-width:58ch;font-size:17px}.who p:last-child{margin:0}
+.who .lede{font-size:clamp(21px,2.4vw,28px);line-height:1.35;max-width:30ch;margin-bottom:18px}
+.foot{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-top:clamp(18px,2.5vw,30px)}
+.tb{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink)}
+.tb .c{border:1px solid var(--ink);margin:-.5px;padding:9px 12px}.tb .w2{grid-column:span 2}
+.tb span{display:block;font-size:13px;color:var(--muted)}.tb b{font:600 21px/1.2 "Barlow Condensed",sans-serif}
+.tb .cta{display:flex;flex-wrap:wrap;gap:10px;padding:12px}.tb .cta .btn{flex:1 1 160px}
+@media(max-width:800px){.foot{grid-template-columns:1fr}}
+@media(max-width:600px){.zones{display:none}.frame{outline-offset:4px}}
+</style>
+<section class="band hero" aria-labelledby="name">
+  <div class="zones" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div>
+  <div class="frame">
+    <h1 id="name">Caleb Samante</h1>
+    <div class="foot">
+      <div class="who">
+        <p class="lede">I'm studying mechanical engineering at the Technical University of Mombasa, and I build software in Python.</p>
+        <p>In class I design machine parts: shafts, gears and structures, taken from hand calculations through to toleranced SolidWorks drawings. Outside class I build software for finance: AI agents that investigate money laundering, trading research tools, and payments that reach M-Pesa.</p>
+        <p>Both come down to the same habit: build things that hold up under load, and show the working.</p>
+      </div>
+      <div class="tb" aria-label="Title block">
+        <div class="c w2"><span>Studying</span><b>Mechanical engineering, Technical University of Mombasa</b></div>
+        <div class="c"><span>Builds</span><b>Python software for finance</b></div>
+        <div class="c"><span>Based in</span><b>Kenya</b></div>
+        <div class="c w2 cta"><a class="btn" data-wa href="https://wa.me/254710326074" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn ghost" href="#contact">Send a message</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px 48px;align-items:end;padding-bottom:22px;border-bottom:2px solid var(--ink)}
+.sec-head p{margin:0;color:var(--muted);max-width:62ch}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) minmax(0,1fr);gap:20px clamp(20px,3vw,44px);padding:30px 0;border-bottom:1px solid var(--line)}
+.proj h3 a{text-decoration:none}.kind{margin:8px 0 0;font-weight:500}
+.tag{display:inline-block;margin-top:12px;padding:3px 10px;background:var(--zone);color:var(--cobalt);font-size:14px;font-weight:500;border-radius:2px}
+.proj .body p{margin:0 0 10px}.proj ul.pts{margin:0;padding-left:1.1em}.proj ul.pts li{margin:4px 0}
+.figs{display:flex;flex-wrap:wrap;gap:8px 26px;margin:0 0 14px}.figs div{display:flex;flex-direction:column-reverse}
+.figs dt{font-size:13px;color:var(--muted);max-width:16ch;line-height:1.3}.figs dd{margin:0;font:700 34px/1 "Barlow Condensed",sans-serif;color:var(--cobalt)}
+.stack{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0}
+.stack li{border:1px solid var(--line);padding:2px 9px;font-size:14px;border-radius:2px;white-space:nowrap}
+.acts{display:flex;flex-wrap:wrap;gap:8px}.acts .btn{min-height:44px;padding:8px 14px;font-size:15px}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.proj .side{grid-column:1/-1}}
+@media(max-width:600px){.sec-head,.proj{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="work-h">Software</h2><p>Things I've built in Python, mostly where AI agents meet money. The code stays private: ask for a walkthrough and I'll take you through it.</p></div>
+
+    <article class="proj">
+      <div><h3>Casefile</h3><p class="kind">An AI investigator for anti-money-laundering alerts that shows why it decided.</p><span class="tag">Open Agent Hackathon 2026, Track 02</span></div>
+      <div class="body">
+        <p>Casefile takes a suspicious-transaction alert from one bank, follows the money into a partner bank through federated SQL, tests innocent explanations, and drafts a suspicious-activity report in which every claim cites the exact query and rows behind it.</p>
+        <ul class="pts"><li>A verifier rejects any claim its evidence doesn't support before an analyst reads it.</li><li>The investigation runs in bounded steps, so long cases don't blow up the model's context.</li><li>Streamlit analyst view: alert inbox, decision card, money-flow graph and a downloadable report draft.</li></ul>
+      </div>
+      <div class="side">
+        <dl class="figs"><div><dt>precision on 30 test alerts</dt><dd>89%</dd></div><div><dt>automated tests</dt><dd>68</dd></div></dl>
+        <ul class="stack"><li>Python</li><li>Streamlit</li><li>Spark SQL (Zetaris)</li><li>NVIDIA Nemotron</li><li>pytest</li></ul>
+        <div class="acts"><a class="btn ghost" data-req="Casefile" href="https://wa.me/254710326074" target="_blank" rel="noopener">Ask for a walkthrough</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>Global Rails</h3><p class="kind">Financial tools for autonomous AI agents in African markets.</p><span class="tag">Live demo</span></div>
+      <div class="body">
+        <p>A toolkit that lets AI agents handle money on their own: check local exchange rates, move stablecoins, swap tokens, pay other services per request, and pay out to M-Pesa.</p>
+        <ul class="pts"><li>Five agent tools: live KES/USDC market data, on-chain transfers, DEX token swaps, x402 pay-per-request payments, and M-Pesa payouts through Safaricom's Daraja API.</li><li>FastAPI backend with an MCP server, so agents can call the tools directly.</li><li>React dashboard deployed on Vercel.</li></ul>
+      </div>
+      <div class="side">
+        <dl class="figs"><div><dt>financial tools for agents</dt><dd>5</dd></div></dl>
+        <ul class="stack"><li>Python</li><li>FastAPI</li><li>MCP</li><li>web3.py</li><li>M-Pesa Daraja</li><li>React</li></ul>
+        <div class="acts"><a class="btn" href="https://global-rails-azure.vercel.app" target="_blank" rel="noopener">Open the live demo</a><a class="btn ghost" data-req="Global Rails" href="https://wa.me/254710326074" target="_blank" rel="noopener">Ask for a walkthrough</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>Deflection Bot</h3><p class="kind">A research engine for forex and metals trading that's built to stay honest.</p><span class="tag">Phase 1 complete: research engine</span></div>
+      <div class="body">
+        <p>It detects bullish and bearish reversal candles (engulfing, hammer, shooting star), turns them into trade signals, and backtests them with the real historical bid/ask spread, so a strategy has to prove it has an edge before it touches an order.</p>
+        <ul class="pts"><li>Separate in-sample and out-of-sample periods, t-statistics, expectancy in R, and results by year.</li><li>A lookahead detector every strategy must pass, plus random-walk tests: on data with no edge, the backtester has to lose.</li><li>Next phase: execution on an OANDA demo account with broker-side stop-loss and Telegram alerts.</li></ul>
+      </div>
+      <div class="side">
+        <dl class="figs"><div><dt>automated tests</dt><dd>27</dd></div></dl>
+        <ul class="stack"><li>Python</li><li>pandas</li><li>pytest</li><li>OANDA API</li></ul>
+        <div class="acts"><a class="btn ghost" data-req="Deflection Bot" href="https://wa.me/254710326074" target="_blank" rel="noopener">Ask for a walkthrough</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>Alpha Miner</h3><p class="kind">An autonomous loop that researches quant trading signals on WorldQuant BRAIN.</p><span class="tag">Runs daily, unattended</span></div>
+      <div class="body">
+        <p>Gemini proposes alpha expressions; each is simulated on BRAIN, checked against a quality bar, and submitted automatically if it clears. Results feed back into the next round of ideas.</p>
+        <ul class="pts"><li>Picks less-used data fields so its alphas stay distinct from other researchers'.</li><li>Scheduled runs with a lock, so two runs can never submit the same alpha twice.</li><li>Streamlit dashboard that compares the bot's log with BRAIN's own records.</li></ul>
+      </div>
+      <div class="side">
+        <ul class="stack"><li>Python</li><li>Google Gemini</li><li>REST APIs</li><li>Streamlit</li><li>pandas</li></ul>
+        <div class="acts"><a class="btn ghost" data-req="Alpha Miner" href="https://wa.me/254710326074" target="_blank" rel="noopener">Ask for a walkthrough</a></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>AVAX Wealth Copilot</h3><p class="kind">A trading assistant that lives in Telegram, on the Avalanche test network.</p><span class="tag">Avalanche Fuji testnet</span></div>
+      <div class="body">
+        <p>Pick an asset in Telegram and the bot runs technical analysis (RSI 14 and EMA 9/21 crossovers) before proposing an entry, then watches the position in the background and exits on take-profit or stop-loss.</p>
+        <ul class="pts"><li>Three risk profiles: Conservative, Balanced and Degen.</li><li>On-chain execution with Snowtrace explorer links for every trade.</li></ul>
+      </div>
+      <div class="side">
+        <dl class="figs"><div><dt>risk profiles</dt><dd>3</dd></div></dl>
+        <ul class="stack"><li>Python</li><li>Telegram Bot API</li><li>web3.py</li><li>Avalanche</li></ul>
+        <div class="acts"><a class="btn ghost" data-req="AVAX Wealth Copilot" href="https://wa.me/254710326074" target="_blank" rel="noopener">Ask for a walkthrough</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.course{background:var(--zone)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}.shaft-h{margin-top:30px}
+.course h3{margin-bottom:6px}.course .sub{margin:0 0 16px;color:var(--muted)}
+.sheetfig{margin:0 0 28px;padding:clamp(12px,2.5vw,28px);background:var(--paper);border:2px solid var(--ink)}.fig svg{display:block;width:100%;height:auto;overflow:visible}
+.fig .narrow{display:none}@media(max-width:760px){.fig .wide{display:none}.fig .narrow{display:block}}
+.ol{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linejoin:round}.cl{stroke:var(--ink);stroke-width:1;stroke-dasharray:28 6 4 6}
+.hl{stroke:var(--muted);stroke-width:1.1}.ex{stroke:var(--cobalt);stroke-width:1}.ld{fill:none;stroke:var(--ink);stroke-width:1}.dot,.ah{fill:var(--cobalt)}.dot{fill:var(--ink)}
+.dm{fill:none;stroke:var(--cobalt);stroke-width:1.4;stroke-dasharray:1;animation:draw 1.3s .35s ease-out both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.dt{fill:var(--cobalt);font:600 22px "Barlow Condensed",sans-serif}.nt{fill:var(--ink);font:500 19px "Barlow Condensed",sans-serif}.st{fill:var(--ink);font:600 20px "Barlow Condensed",sans-serif}
+.narrow .dt{font-size:26px}.narrow .nt,.narrow .st{font-size:23px}
+.halo{paint-order:stroke;stroke:var(--paper);stroke-width:7px}
+.js .fig:not(.in) .dm{animation-play-state:paused}
+table.spec{width:100%;border-collapse:collapse;background:var(--paper);border:2px solid var(--ink)}
+.spec th,.spec td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+.spec th{width:38%;font-weight:500;color:var(--muted)}.spec td{font-weight:500}
+.lab{background:var(--paper);border:2px solid var(--ink);padding:20px 22px;margin-bottom:22px}.lab p{margin:0}
+.mods{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.mods li{padding:11px 0;border-bottom:1px solid var(--line)}.mods b{display:block;font-weight:600}.mods span{color:var(--muted);font-size:15px}
+@media(max-width:800px){.cgrid{grid-template-columns:1fr}}
+@media(max-width:600px){.spec th{width:auto}}
+</style>
+<section class="band course" id="course" aria-labelledby="course-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="course-h">Engineering coursework</h2><p>Machine design and electronics at the Technical University of Mombasa, done the way industry expects: calculations first, then drawings someone could actually manufacture from.</p></div>
+    <h3 class="shaft-h">Designing a shaft for 461 kW</h3>
+    <p class="sub">Mechanical Engineering Design I (TMC 4312), group project with four members</p>
+    <figure class="fig sheetfig" aria-label="Engineering drawing of the hollow shaft from this project">
+      <svg class="wide" viewBox="0 0 1040 300" role="img" aria-labelledby="dt1">
+        <title id="dt1">Section A–A of a hollow shaft: 500 mm long, 70 mm outside diameter, 30 mm bore, AISI 1045 cold-drawn steel, transmitting 461 kW at 400 rpm</title>
+        <defs>
+          <pattern id="hp" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="hl" x1="0" y1="0" x2="0" y2="9"/></pattern>
+          <marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="ah" d="M0 1.6L10 5L0 8.4z"/></marker>
+        </defs>
+        <line class="cl" x1="66" y1="150" x2="962" y2="150"/>
+        <rect x="100" y="94" width="800" height="32" fill="url(#hp)"/><rect x="100" y="174" width="800" height="32" fill="url(#hp)"/>
+        <path class="ol" d="M100 126V94H900V126M900 174V206H100V174M100 126H900M100 174H900"/>
+        <line class="ex" x1="100" y1="212" x2="100" y2="254"/><line class="ex" x1="900" y1="212" x2="900" y2="254"/>
+        <line class="dm" pathLength="1" x1="100" y1="244" x2="900" y2="244" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text class="dt" x="500" y="236" text-anchor="middle">500</text>
+        <line class="ex" x1="94" y1="94" x2="30" y2="94"/><line class="ex" x1="94" y1="206" x2="30" y2="206"/>
+        <line class="dm" pathLength="1" x1="44" y1="94" x2="44" y2="206" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text class="dt" transform="translate(36 150) rotate(-90)" text-anchor="middle">Ø70</text>
+        <line class="dm" pathLength="1" x1="640" y1="127" x2="640" y2="173" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text class="dt halo" x="651" y="145">Ø30</text>
+        <path class="ld" d="M300 112L338 52H560"/><circle class="dot" cx="300" cy="112" r="3.2"/>
+        <text class="nt" x="344" y="44">AISI 1045 cold-drawn, Sy 530 MPa</text>
+        <path class="dm" pathLength="1" d="M915 92A22 58 0 0 1 915 208" marker-end="url(#ar)"/>
+        <text class="nt" x="1004" y="72" text-anchor="end">461 kW at 400 rpm, T ≈ 11.0 kN·m</text>
+        <text class="st" x="500" y="292" text-anchor="middle">Section A–A, hollow shaft</text>
+      </svg>
+      <svg class="narrow" viewBox="0 0 560 300" role="img" aria-labelledby="dt2">
+        <title id="dt2">Section A–A of a hollow shaft, shown broken: 500 mm long, 70 mm outside diameter, 30 mm bore</title>
+        <line class="cl" x1="56" y1="150" x2="500" y2="150"/>
+        <rect x="80" y="94" width="190" height="32" fill="url(#hp)"/><rect x="80" y="174" width="190" height="32" fill="url(#hp)"/>
+        <rect x="290" y="94" width="190" height="32" fill="url(#hp)"/><rect x="290" y="174" width="190" height="32" fill="url(#hp)"/>
+        <path class="ol" d="M80 126V94H270M270 206H80V174M80 126H270M80 174H270M290 94H480V126M480 174V206H290M290 126H480M290 174H480"/>
+        <path class="ld" d="M270 94q8 14 0 28t0 28t0 28t0 28M290 94q8 14 0 28t0 28t0 28t0 28"/>
+        <line class="ex" x1="80" y1="212" x2="80" y2="254"/><line class="ex" x1="480" y1="212" x2="480" y2="254"/>
+        <line class="dm" pathLength="1" x1="80" y1="244" x2="480" y2="244" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text class="dt" x="280" y="235" text-anchor="middle">500</text>
+        <line class="ex" x1="74" y1="94" x2="26" y2="94"/><line class="ex" x1="74" y1="206" x2="26" y2="206"/>
+        <line class="dm" pathLength="1" x1="38" y1="94" x2="38" y2="206" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text class="dt" transform="translate(29 150) rotate(-90)" text-anchor="middle">Ø70</text>
+        <line class="dm" pathLength="1" x1="392" y1="127" x2="392" y2="173" marker-start="url(#ar)" marker-end="url(#ar)"/>
+        <text class="dt halo" x="403" y="147">Ø30</text>
+        <path class="ld" d="M150 112L180 52H300"/><circle class="dot" cx="150" cy="112" r="3.4"/>
+        <text class="nt" x="186" y="43">AISI 1045 cold-drawn</text>
+        <path class="dm" pathLength="1" d="M494 92A22 58 0 0 1 494 208" marker-end="url(#ar)"/>
+        <text class="nt" x="548" y="76" text-anchor="end">T ≈ 11.0 kN·m</text>
+        <text class="st" x="280" y="292" text-anchor="middle">Section A–A, hollow shaft</text>
+      </svg>
+    </figure>
+    <div class="cgrid">
+      <div>
+        <table class="spec">
+          <tr><th scope="row">Brief</th><td>461 kW at 400 rpm, 500 mm long, suddenly applied load with minor shocks</td></tr>
+          <tr><th scope="row">Design torque</th><td>≈ 11.0 kN·m</td></tr>
+          <tr><th scope="row">Material</th><td>AISI 1045 cold-drawn steel (Sut 630 MPa, Sy 530 MPa)</td></tr>
+          <tr><th scope="row">Method</th><td>Shigley, factor of safety 1.5, shock factors Km and Ks</td></tr>
+          <tr><th scope="row">Result</th><td>Solid Ø70 mm, and hollow Ø70/Ø30 mm: about 18% lighter while keeping about 97% of the torsional stiffness</td></tr>
+          <tr><th scope="row">Drawings</th><td>SolidWorks, with datums, geometric tolerances, surface finish, heat-treatment notes and bearing fits</td></tr>
+        </table>
+      </div>
+      <div>
+        <div class="lab">
+          <h3>Electronics lab work</h3>
+          <p class="sub">Analogue and Digital Electronics</p>
+          <p>Identified BJT terminals on NPN and PNP transistors using a multimeter's diode test, and built the basic logic gates from NAND gates alone. Each written up as a full lab report: objectives, procedure, results and analysis.</p>
+        </div>
+        <ul class="mods">
+          <li><b>Solid and Structural Mechanics III</b><span>Thick cylinders, unsymmetrical bending</span></li>
+          <li><b>Metrology</b><span>Slip gauges, comparators, autocollimator, angle measurement</span></li>
+          <li><b>Gear design</b><span>Spur and helical gears, contact ratio, interference</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+table.skills{width:100%;border-collapse:collapse;margin-top:6px}
+.skills th,.skills td{padding:14px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.skills th{width:28%;font:600 24px/1.2 "Barlow Condensed",sans-serif;padding-right:24px}
+@media(max-width:600px){.skills th,.skills td{display:block;width:auto;padding:0}.skills th{padding-top:14px}.skills td{padding-bottom:14px}.skills tr{display:block;border-bottom:1px solid var(--line)}.skills th,.skills td{border:0}}
+</style>
+<section class="band" id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="skills-h">Skills</h2><p>What I reach for, grouped the way I use it.</p></div>
+    <table class="skills">
+      <tr><th scope="row">Languages</th><td>Python (main language), JavaScript, SQL</td></tr>
+      <tr><th scope="row">Python tools</th><td>pandas, Streamlit, FastAPI, pytest, requests</td></tr>
+      <tr><th scope="row">AI agents</th><td>LLM tool use, MCP servers, Google Gemini, NVIDIA Nemotron, evidence-checked outputs</td></tr>
+      <tr><th scope="row">Trading and quant</th><td>Backtesting with real spreads, technical indicators (RSI, EMA, Bollinger Bands), WorldQuant BRAIN alphas, freqtrade</td></tr>
+      <tr><th scope="row">Web3 and payments</th><td>web3.py, Avalanche, DEX swaps, x402 payments, M-Pesa Daraja API</td></tr>
+      <tr><th scope="row">Frontend</th><td>React, Vite, deployment on Vercel</td></tr>
+      <tr><th scope="row">Engineering</th><td>SolidWorks, engineering drawing and GD&amp;T, machine design to Shigley, metrology</td></tr>
+    </table>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--band);color:#fff}
+.contact h2{color:#fff}.contact .intro{max-width:56ch;margin:12px 0 0;color:#dfe6ff}
+.kgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);margin-top:30px}
+.cf{display:grid;gap:14px}.cf label{display:grid;gap:5px;font-weight:500}
+.cf input,.cf textarea{font:16px "IBM Plex Sans",sans-serif;padding:12px;border:2px solid transparent;border-radius:3px;background:#fff;color:#1b1d22;width:100%}
+.cf textarea{min-height:130px;resize:vertical}.cf input:focus-visible,.cf textarea:focus-visible{outline-color:#fff}
+.sends{display:flex;flex-wrap:wrap;gap:10px}.contact .btn{background:#fff;color:#1240e0;border-color:#fff;flex:1 1 190px}
+.contact .btn.ghost{background:transparent;color:#fff}.contact .btn:focus-visible{outline-color:#fff}
+.hint{min-height:1.5em;margin:0;color:#fff;font-weight:500}
+.lines{display:grid;gap:12px;align-content:start}
+.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border:1px solid rgba(255,255,255,.45);padding:12px 14px;border-radius:3px}
+.line span{display:block;font-size:13px;color:#dfe6ff}.line a,.line b{font:600 clamp(19px,5.2vw,22px)/1.2 "Barlow Condensed",sans-serif;color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:6px 14px;border:1px solid #fff;background:transparent;color:#fff;font:500 15px "IBM Plex Sans",sans-serif;border-radius:3px;cursor:pointer}
+.qr{display:flex;gap:16px;align-items:center}.qr[hidden]{display:none}.qr #qr{width:124px;flex:none;background:#fff;padding:8px;border-radius:3px}.qr #qr svg{display:block;width:100%;height:auto}
+.qr p{margin:0;color:#dfe6ff;font-size:15px}
+@media(max-width:800px){.kgrid{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Let's talk</h2>
+    <p class="intro">WhatsApp is the quickest way to reach me. Write your message here and it opens a WhatsApp chat with me, already filled in. Email works too.</p>
+    <div class="kgrid">
+      <form class="cf" id="cf" novalidate>
+        <label for="fn">Your name<input id="fn" autocomplete="name"></label>
+        <label for="fc">Company or organisation (optional)<input id="fc" autocomplete="organization"></label>
+        <label for="fm">Message<textarea id="fm" placeholder="Tell me about the role or project."></textarea></label>
+        <div class="sends">
+          <a class="btn" id="sendWa" href="https://wa.me/254710326074" target="_blank" rel="noopener">Send on WhatsApp</a>
+          <a class="btn ghost" id="sendMail" href="mailto:calebsamante001@gmail.com">Send by email</a>
+        </div>
+        <p class="hint" id="hint" role="status"></p>
+      </form>
+      <div class="lines">
+        <div class="line"><div><span>WhatsApp</span><a href="https://wa.me/254710326074" target="_blank" rel="noopener">+254 710 326 074</a></div></div>
+        <div class="line"><div><span>WhatsApp (second line)</span><a href="https://wa.me/254115453015" target="_blank" rel="noopener">+254 115 453 015</a></div></div>
+        <div class="line"><div><span>Email</span><b id="em">calebsamante001@gmail.com</b></div><button class="copy" id="copyEm" type="button">Copy</button></div>
+        <div class="qr" id="qrbox" hidden><div id="qr" aria-label="QR code that opens a WhatsApp chat with Caleb"></div><p>Scan with your phone's camera to open a WhatsApp chat with me.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:18px max(5vw,16px);font-size:14px;color:var(--muted);border-top:2px solid var(--ink)}
+</style>
+<footer class="end"><span>Caleb Samante</span><span>Portfolio, revised December 2026</span><span>Kenya</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{
+  const WA = ['254710326074', '254115453015'];
+  const EMAIL = 'calebsamante001@gmail.com';
+  const wa = (num, text) => 'https://wa.me/' + num + (text ? '?text=' + encodeURIComponent(text) : '');
+
+  for (const a of document.querySelectorAll('[data-req]')) {
+    a.href = wa(WA[0], 'Hi Caleb, I saw ' + a.dataset.req + ' on your portfolio and would like a walkthrough of the code.');
+  }
+  for (const a of document.querySelectorAll('[data-wa]')) {
+    a.href = wa(WA[0], 'Hi Caleb, I found your portfolio and would like to talk.');
+  }
+
+  const fn = document.getElementById('fn'), fc = document.getElementById('fc'), fm = document.getElementById('fm');
+  const sendWa = document.getElementById('sendWa'), sendMail = document.getElementById('sendMail'), hint = document.getElementById('hint');
+  const compose = () => {
+    const name = fn.value.trim(), co = fc.value.trim(), msg = fm.value.trim();
+    let who = name ? 'Hi Caleb, this is ' + name + (co ? ' from ' + co : '') + '.' : 'Hi Caleb,';
+    const text = who + '\n\n' + msg;
+    sendWa.href = wa(WA[0], text);
+    const subject = 'Portfolio enquiry' + (name ? ' from ' + name : '') + (co ? ', ' + co : '');
+    sendMail.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+    if (msg) hint.textContent = '';
+  };
+  for (const el of [fn, fc, fm]) el.addEventListener('input', compose);
+  for (const b of [sendWa, sendMail]) {
+    b.addEventListener('click', e => {
+      if (!fm.value.trim()) { e.preventDefault(); hint.textContent = 'Write a message first, then choose how to send it.'; fm.focus(); return; }
+      compose();
+      hint.textContent = b === sendWa ? 'Opening WhatsApp. Press send in the chat to deliver it.' : 'Opening your email app. If nothing opens, copy the address on the right.';
+    });
+  }
+  document.getElementById('cf').addEventListener('submit', e => e.preventDefault());
+
+  const figs = document.querySelectorAll('.fig');
+  if ('IntersectionObserver' in window) {
+    const figObserver = new IntersectionObserver(entries => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); figObserver.unobserve(e.target); }
+    }, { threshold: 0.3 });
+    figs.forEach(f => figObserver.observe(f));
+  } else figs.forEach(f => f.classList.add('in'));
+
+  const copyBtn = document.getElementById('copyEm');
+  copyBtn.addEventListener('click', () => {
+    const done = () => { copyBtn.textContent = 'Copied'; setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1800); };
+    const fallback = () => { const r = document.createRange(); r.selectNodeContents(document.getElementById('em')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = 'Selected'; };
+    try { navigator.clipboard.writeText(EMAIL).then(done, fallback); } catch (err) { fallback(); }
+  });
+
+  try {
+    if (window.qrcode) {
+      const q = qrcode(0, 'M'); q.addData(wa(WA[0])); q.make();
+      document.getElementById('qr').innerHTML = q.createSvgTag(4, 0);
+      document.getElementById('qrbox').hidden = false;
+    }
+  } catch (err) { /* QR code is optional */ }
+}
+</script>
+</body>
+</html>
